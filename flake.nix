@@ -7,7 +7,7 @@
     let
       lib = nixpkgs.lib;
 
-      version = "1.8.9";
+      version = "2.2.0";
 
       mkPackage = system:
         let
@@ -19,9 +19,9 @@
           appimage = pkgs.fetchurl {
             url = "https://github.com/DeliciousMeatPop/VRCD/releases/download/v${version}/vr-cyberdeck-${version}-${arch}.AppImage";
             hash = if isArm then
-              "sha256-WoZeXwWO70sOALz5RdjrcW8GrRBsoLNtcu72NqUVlzI="
+              "sha256-mwNsPRJCS1KXYWsgcp/gmWhtZglTfaB+tQ6zezPQXyQ="
             else
-              "sha256-9PKeGit/h11a/cEAVZG2LV7VDJTNjASHrj+FBPo05CQ=";
+              "sha256-9GuBenG2qKMmJ0HHOSaUSrmVWOK+A7iLU/7YFcjQnrg=";
           };
 
           extracted = pkgs.appimageTools.extract {
